@@ -17,7 +17,6 @@
 - Centralized bundle version metadata in `VERSION` and added copyright metadata to the generated app bundle.
 - Reused the ISO-8601 log timestamp formatter on the diagnostics queue.
 
-
 ## 0.4.0 — collaboration and reliability groundwork
 
 - Reorganized the monolithic Swift source into focused app files and a framework-independent `StageCycleCore` module.

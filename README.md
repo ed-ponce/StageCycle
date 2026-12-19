@@ -45,10 +45,6 @@ The project is looking for help from people who know macOS internals, AppKit, Ac
 
 **The original author is not positioning this as a finished competing window manager.** The goal is to share the work and make it easier for a more experienced Swift/macOS developer to take ownership.
 
-## Possible upstream destination: Vorssaint
-
-One possible home for this functionality is [Vorssaint](https://github.com/vorssaint/vorssaint-utils), an open-source macOS menu-bar toolkit that already includes window-management features. A native Stage Manager group switcher could be a useful addition to that project, but this repository is independent and is not affiliated with or endorsed by Vorssaint. Integration would be a conversation with its maintainers, not an assumption. They may prefer to reuse the findings, redesign the implementation or decline the feature. StageCycle is currently MIT-licensed, while the Vorssaint repository currently identifies its source as GPL-3.0-or-later; any direct code reuse should be reviewed with the maintainers and preserve the applicable license notices.
-
 ## Project layout
 
 ```text
@@ -87,7 +83,7 @@ No third-party package dependencies are required.
 Clone the repository:
 
 ```sh
-git clone https://github.com/REPLACE_WITH_OWNER/StageCycle.git
+git clone https://github.com/ed-ponce/StageCycle.git
 cd StageCycle
 ```
 
@@ -169,6 +165,6 @@ Useful contributions include documentation of Accessibility-tree changes, tests,
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0. See [LICENSE](LICENSE).
 
-StageCycle is an independent community experiment. It is not affiliated with Apple, and it is not affiliated with Vorssaint.
+StageCycle is an independent community experiment. It is not affiliated with Apple.
